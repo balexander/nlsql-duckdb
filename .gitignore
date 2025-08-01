@@ -1,0 +1,10 @@
+# Virtual env
+.venv/
+
+# IDE / editor clutter
+.idea/
+.vscode/
+__pycache__/
+
+# Secrets
+.env
